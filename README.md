@@ -8,7 +8,7 @@ I am passionate about building scalable web applications and solving real-world 
 - Frontend: HTML, CSS, JavaScript, React
 - Backend: Django, Django REST Framework
 - Database: PostgreSQL, MySQL
-- Languages: Python, JavaScript
+- Languages: Java, Python, JavaScript, C
 - Tools: Git, GitHub, VS Code
 
 ## 🚀 Projects
