@@ -1,96 +1,90 @@
- <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=230&section=header&text=ABHISHEK%20NANDA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILD.%20BREAK.%20INNOVATE.&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Abhishek Nanda header"/>
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full+Stack+Developer;Java+%7C+Python+%7C+React;Turning+Ideas+Into+Real+Products;Building+Today.+Scaling+Tomorrow." alt="Typing SVG"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=230&section=header&text=ABHISHEK%20NANDA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILD.%20BREAK.%20INNOVATE.&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Abhishek Nanda"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full+Stack+Developer;Java+%7C+Python+%7C+React;Turning+Ideas+Into+Real+Products" alt="Developer introduction"/>
 
 <br/>
 
 <a href="https://github.com/Abhishek-Dev-84">
-<img src="https://img.shields.io/badge/GitHub-Abhishek--Dev--84-111827?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/abhishek-nanda-56aab731a/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=Abhishek-Dev-84&style=for-the-badge&color=6D28D9" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Abhishek-Dev-84&style=for-the-badge&color=0891B2"/>
 
 </div>
 
+<br/>
+
 ---
 
-## ◈ ABOUT ME
+## ABOUT
 
-<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer animation"/>
+<img align="right" width="210" src="https://github.com/Abhishek-Dev-84.png" alt="Abhishek Nanda"/>
 
-```yaml
-name: Abhishek Nanda
-role: Aspiring Software Developer
-education: B.Tech CSE
-university: C. V. Raman Global University
+I'm **Abhishek Nanda**, a Computer Science undergraduate at C. V. Raman Global University, interested in building software that solves practical problems.
 
-interests:
-  - Software Engineering
-  - Full Stack Development
-  - Problem Solving
-  - AI-powered Applications
-  - Real-world Product Development
+My work revolves around full-stack development, backend engineering, and experimenting with ideas that can become useful products.
 
-currently_exploring:
-  - Java & Spring Boot
-  - Data Structures & Algorithms
-  - Backend Engineering
-  - System Design
+Currently spending most of my time on:
 
-mindset: "Build things that matter."
-```
+- Strengthening Java and backend development.
+- Learning Data Structures and Algorithms.
+- Building applications with real-world use cases.
+- Understanding how scalable software systems work.
 
-I enjoy turning ideas into functional products, experimenting with technology, and solving problems that have real-world applications.
-
-I believe in building, breaking, learning, and improving — one project at a time.
+I prefer learning by building, testing, breaking things, and figuring out why they don't work.
 
 <br clear="right"/>
 
 ---
 
-## ◈ TECH ARSENAL
+## TECHNOLOGIES
 
-<div align="center">
+**Languages**
 
-**PROGRAMMING LANGUAGES**
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,javascript,c&theme=dark" height="43"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,python,javascript,c&theme=dark" alt="Programming languages"/>
+**Frontend**
 
-**FRONTEND DEVELOPMENT**
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="43"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Frontend technologies"/>
+**Backend & Databases**
 
-**BACKEND & DATABASE**
+<p>
+<img src="https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark" height="43"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark" alt="Backend and database technologies"/>
+**Tools**
 
-**DEVELOPER TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Developer tools"/>
-
-</div>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="43"/>
+</p>
 
 ---
 
-## ◈ FEATURED PROJECTS
+## SELECTED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🐾 Smart Pet Care
+### Smart Pet Care
 
-An integrated digital ecosystem for pet owners.
+A digital platform designed to simplify everyday pet care.
 
-- Pet health tracking
+- Pet profiles and health records
 - Vaccination reminders
-- AI-based pet detection
+- AI-assisted disease prediction
 - Veterinary discovery
-- Lost & Found
+- Lost and found functionality
 - Pet marketplace
 
 **Status:** In Development
@@ -98,47 +92,50 @@ An integrated digital ecosystem for pet owners.
 </td>
 <td width="50%" valign="top">
 
-### 🌱 SwachhTrack
+### SwachhTrack
 
-A smart waste management solution concept.
+A smart waste management concept focused on improving municipal collection operations.
 
-- Smart-bin monitoring
-- Fill-level detection
-- GPS-based tracking
+- Smart bin fill-level monitoring
+- Sensor-based waste detection
+- GPS-based bin tracking
 - Collection route optimization
-- Municipal analytics
+- Municipal analytics dashboard
 
-**Focus:** Smart Cities & Sustainability
+**Focus:** Smart Cities
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### 🌾 Farmer E-Commerce
+### Farmer E-Commerce
 
-A platform connecting farmers with buyers.
+An online marketplace concept connecting farmers with potential buyers.
 
 - User authentication
 - Product management
 - CRUD operations
 - Database integration
+- Farmer-focused marketplace
 
-**Stack:** Django, PostgreSQL
+**Stack:** Django · PostgreSQL
 
 </td>
 <td width="50%" valign="top">
 
-### ⚡ Full Stack Experiments
+### Pravasi Aarogya
 
-Building applications from frontend to backend.
+A digital health record management solution concept for migrant workers.
 
-- Responsive interfaces
-- REST API integration
-- Authentication systems
-- Database-driven applications
+- QR-based health identification
+- Multilingual accessibility
+- Digital health records
+- Consent-based information access
+- Healthcare record management
 
-**Focus:** Practical Engineering
+**Context:** Smart India Hackathon
 
 </td>
 </tr>
@@ -146,58 +143,55 @@ Building applications from frontend to backend.
 
 ---
 
-## ◈ GITHUB ANALYTICS
+## GITHUB ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dev-84&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek-Dev-84&theme=tokyonight&hide_border=true" width="49%" alt="GitHub contribution streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dev-84&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="65%" alt="Most used programming languages"/>
-
-</div>
-
----
-
-## ◈ 3D CONTRIBUTION WORLD
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Abhishek-Dev-84/Abhishek-Dev-84/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-</div>
-
----
-
-## ◈ CURRENT MISSION
-
-<div align="center">
-
-| Mission | Direction |
-|:---|:---|
-| 💻 Engineering | Become a strong software developer |
-| 🧠 Problem Solving | Master Data Structures & Algorithms |
-| ⚙️ Backend | Java & Spring Boot |
-| 🏗️ Projects | Build production-level applications |
-| 🎯 Long-term Goal | Work at a top product-based company |
+<a href="https://github.com/Abhishek-Dev-84">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dev-84&show_icons=true&theme=transparent&hide_border=true&rank_icon=github&title_color=38BDF8&icon_color=22D3EE&text_color=C9D1D9" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/Abhishek-Dev-84">
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek-Dev-84&theme=transparent&hide_border=true&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8" alt="GitHub streak"/>
+</a>
 
 <br/>
 
-### "Don't just write code. Build things worth remembering."
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dev-84&layout=compact&theme=transparent&hide_border=true&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
 
 </div>
 
 ---
 
+## CONTRIBUTION LANDSCAPE
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:050816&height=120&section=footer" width="100%" alt="Footer decoration"/>
+<img src="https://raw.githubusercontent.com/Abhishek-Dev-84/Abhishek-Dev-84/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution landscape"/>
 
-**Thanks for visiting my profile!**
+</div>
 
-⭐ Explore my repositories and follow my journey.
+---
+
+## CURRENT FOCUS
+
+| Area | What I'm working towards |
+|:---|:---|
+| Software Development | Strong programming fundamentals |
+| Problem Solving | Data Structures & Algorithms |
+| Backend Engineering | Java and Spring Boot |
+| Development | Better full-stack applications |
+| Engineering | Understanding scalable systems |
+
+<br/>
+
+<div align="center">
+
+### BUILD WITH PURPOSE. IMPROVE WITH EVERY ITERATION.
+
+*Thanks for stopping by. Feel free to explore my repositories.*
+
+<a href="https://github.com/Abhishek-Dev-84?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
