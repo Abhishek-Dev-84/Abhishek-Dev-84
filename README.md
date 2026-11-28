@@ -162,16 +162,6 @@ Building applications from frontend to backend.
 
 ---
 
-## ◈ CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishek-Dev-84&bg_color=0d1117&color=38bdf8&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity"/>
-
-</div>
-
----
-
 ## ◈ 3D CONTRIBUTION WORLD
 
 <div align="center">
