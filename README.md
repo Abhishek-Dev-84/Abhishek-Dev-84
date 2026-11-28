@@ -170,11 +170,17 @@ Building applications from frontend to backend.
 
 ## ◈ 3D CONTRIBUTION WORLD
 
+
 <div align="center">
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Graph"/>
+<img
+  src="https://raw.githubusercontent.com/Abhishek-Dev-84/Abhishek-Dev-84/main/profile-3d-contrib/profile-night-rainbow.svg"
+  width="100%"
+  alt="3D GitHub Contribution Graph"
+/>
 
 </div>
+
 
 ---
 
