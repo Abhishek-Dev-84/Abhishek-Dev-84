@@ -1,257 +1,203 @@
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:172554,100:6D28D9&height=230&section=header&text=ABHISHEK%20NANDA&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILD.%20BREAK.%20INNOVATE.&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Abhishek Nanda header"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,100:071B20&height=170&section=header&text=ABHISHEK%20NANDA&fontSize=48&fontColor=E5F7F5&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=15&descColor=38BDF8&descAlignY=72" width="100%" alt="Abhishek Nanda"/>
-
-<a href="https://github.com/Abhishek-Dev-84">
-<img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/abhishek-nanda-56aab731a/">
-<img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=0A66C2"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=Abhishek-Dev-84&style=flat-square&color=0D9488&label=VISITORS"/>
-
-</div>
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│                                                              │
-│   abhishek@nanda                                             │
-│   ────────────────────────────────────────────────────────   │
-│                                                              │
-│       ▄▄▄       ▄▄▄                                          │
-│       ███       ███       OS       : Developer               │
-│       █████████████       HOST     : C. V. Raman Global Univ. │
-│       ███       ███       ROLE     : Full Stack Developer    │
-│       ███       ███       DEGREE   : B.Tech CSE               │
-│                           STATUS   : Building & Learning     │
-│                                                              │
-│                           FOCUS    : Backend Engineering      │
-│                           INTEREST : Software Development    │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
-
-## `01 / about`
-
-```bash
-$ whoami
-```
-
-I'm Abhishek Nanda, a Computer Science undergraduate interested in software development and building practical applications.
-
-I enjoy working across the stack, understanding how systems work behind the interface, and turning ideas into functional software.
-
-```bash
-$ cat currently_working_on.txt
-```
-
-```yaml
-learning:
-  - Java
-  - Spring Boot
-  - Data Structures & Algorithms
-
-building:
-  - Full Stack Applications
-  - Backend Systems
-  - AI-powered Applications
-
-interested_in:
-  - Software Engineering
-  - Problem Solving
-  - System Architecture
-```
-
-```bash
-$ echo $MINDSET
-```
-
-`Understand → Build → Test → Break → Improve`
-
----
-
-## `02 / tech-stack`
-
-```bash
-$ ls -la /usr/local/technologies/
-```
-
-**[ LANGUAGES ]**
-
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,javascript,c&theme=dark" height="42" alt="Java Python JavaScript C"/>
-</p>
-
-**[ FRONTEND ]**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" height="42" alt="HTML CSS React"/>
-</p>
-
-**[ BACKEND & DATABASE ]**
-
-<p>
-<img src="https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark" height="42" alt="Django PostgreSQL MySQL"/>
-</p>
-
-**[ DEVELOPMENT TOOLS ]**
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" height="42" alt="Git GitHub VS Code"/>
-</p>
-
----
-
-## `03 / projects`
-
-```bash
-$ cd ~/projects
-$ ls -1
-```
-
-### `01. swachhtrack/`
-
-<text>
-
-Smart waste management concept focused on improving municipal waste collection.
-
-</text>
-
-```text
-├── Smart bin monitoring
-├── Fill-level detection
-├── GPS-based tracking
-├── Collection route optimization
-└── Municipal analytics
-```
-
-`CATEGORY: SMART CITY / IOT`
-
----
-
-### `02. pravasi-aarogya/`
-
-Digital health record management concept for migrant workers.
-
-```text
-├── QR-based health identification
-├── Multilingual accessibility
-├── Digital health records
-├── Consent-based data access
-└── Healthcare record management
-```
-
-`CATEGORY: DIGITAL HEALTH / SIH`
-
----
-
-### `03. farmer-marketplace/`
-
-A Django-based marketplace concept connecting farmers and buyers.
-
-```text
-├── Authentication
-├── Product management
-├── CRUD operations
-└── PostgreSQL integration
-```
-
-`STACK: DJANGO / POSTGRESQL`
-
----
-
-### `04. smart-pet-care/`
-
-An application in development focused on everyday pet care.
-
-```text
-├── Pet profiles
-├── Health tracking
-├── Vaccination reminders
-├── AI-assisted disease prediction
-└── Veterinary discovery
-```
-
-`STATUS: IN DEVELOPMENT`
-
----
-
-## `04 / github-statistics`
-
-```bash
-$ github --user Abhishek-Dev-84 --stats
-```
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dev-84&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=2DD4BF&text_color=C9D1D9&rank_icon=github" width="49%" height="175" alt="GitHub statistics"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek-Dev-84&hide_border=true&background=00000000&ring=38BDF8&fire=2DD4BF&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=888888" width="49%" height="175" alt="Contribution streak"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Full+Stack+Developer;Java+%7C+Python+%7C+React;Turning+Ideas+Into+Real+Products;Building+Today.+Scaling+Tomorrow." alt="Typing SVG"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dev-84&layout=compact&hide_border=true&bg_color=00000000&title_color=38BDF8&text_color=C9D1D9&langs_count=8" width="55%" height="175" alt="Most used languages"/>
-
-</div>
-
----
-
-## `05 / contribution-graph`
-
-```bash
-$ git log --graph --oneline --all
-```
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Abhishek-Dev-84/Abhishek-Dev-84/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph"/>
-
-</div>
-
----
-
-## `06 / current-objectives`
-
-```bash
-$ cat goals.md
-```
-
-| Priority | Objective | Status |
-|:--|:--|:--|
-| 01 | Java & Spring Boot | Learning |
-| 02 | Data Structures & Algorithms | Ongoing |
-| 03 | Backend Engineering | Building |
-| 04 | Production-level Projects | Ongoing |
-| 05 | Software Engineering Fundamentals | Ongoing |
-
----
-
-## `07 / connect`
-
-```bash
-$ ssh abhishek@nanda
-```
-
-Interested in software development, technical discussions, and collaborating on meaningful projects.
-
-<div align="center">
-
 <a href="https://github.com/Abhishek-Dev-84">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORIES-0D9488?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Abhishek--Dev--84-111827?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/abhishek-nanda-56aab731a/">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
+<img src="https://komarev.com/ghpvc/?username=Abhishek-Dev-84&style=for-the-badge&color=6D28D9" alt="Profile views"/>
+
+</div>
+
+---
+
+## ◈ ABOUT ME
+
+<img align="right" width="260" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer animation"/>
+
+```yaml
+name: Abhishek Nanda
+role: Aspiring Software Developer
+education: B.Tech CSE
+university: C. V. Raman Global University
+
+interests:
+  - Software Engineering
+  - Full Stack Development
+  - Problem Solving
+  - AI-powered Applications
+  - Real-world Product Development
+
+currently_exploring:
+  - Java & Spring Boot
+  - Data Structures & Algorithms
+  - Backend Engineering
+  - System Design
+
+mindset: "Build things that matter."
+```
+
+I enjoy turning ideas into functional products, experimenting with technology, and solving problems that have real-world applications.
+
+I believe in building, breaking, learning, and improving — one project at a time.
+
+<br clear="right"/>
+
+---
+
+## ◈ TECH ARSENAL
+
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,javascript,c&theme=dark" alt="Programming languages"/>
+
+**FRONTEND DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" alt="Frontend technologies"/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=django,postgres,mysql&theme=dark" alt="Backend and database technologies"/>
+
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Developer tools"/>
+
+</div>
+
+---
+
+## ◈ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🐾 Smart Pet Care
+
+An integrated digital ecosystem for pet owners.
+
+- Pet health tracking
+- Vaccination reminders
+- AI-based pet detection
+- Veterinary discovery
+- Lost & Found
+- Pet marketplace
+
+**Status:** In Development
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 SwachhTrack
+
+A smart waste management solution concept.
+
+- Smart-bin monitoring
+- Fill-level detection
+- GPS-based tracking
+- Collection route optimization
+- Municipal analytics
+
+**Focus:** Smart Cities & Sustainability
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌾 Farmer E-Commerce
+
+A platform connecting farmers with buyers.
+
+- User authentication
+- Product management
+- CRUD operations
+- Database integration
+
+**Stack:** Django, PostgreSQL
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ Full Stack Experiments
+
+Building applications from frontend to backend.
+
+- Responsive interfaces
+- REST API integration
+- Authentication systems
+- Database-driven applications
+
+**Focus:** Practical Engineering
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ GITHUB ANALYTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Abhishek-Dev-84&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" alt="GitHub statistics"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhishek-Dev-84&theme=tokyonight&hide_border=true" width="49%" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
-```text
-abhishek@nanda:~$ exit
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Dev-84&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="65%" alt="Most used programming languages"/>
 
-Connection closed.
-Thanks for visiting.
-```
+</div>
+
+---
+
+## ◈ 3D CONTRIBUTION WORLD
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Abhishek-Dev-84/Abhishek-Dev-84/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub contribution graph"/>
+
+</div>
+
+---
+
+## ◈ CURRENT MISSION
+
+<div align="center">
+
+| Mission | Direction |
+|:---|:---|
+| 💻 Engineering | Become a strong software developer |
+| 🧠 Problem Solving | Master Data Structures & Algorithms |
+| ⚙️ Backend | Java & Spring Boot |
+| 🏗️ Projects | Build production-level applications |
+| 🎯 Long-term Goal | Work at a top product-based company |
+
+<br/>
+
+### "Don't just write code. Build things worth remembering."
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:172554,100:050816&height=120&section=footer" width="100%" alt="Footer decoration"/>
+
+**Thanks for visiting my profile!**
+
+⭐ Explore my repositories and follow my journey.
 
 </div>
